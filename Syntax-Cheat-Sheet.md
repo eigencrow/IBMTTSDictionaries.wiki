@@ -1,8 +1,8 @@
-# Overview
+## Overview
 
 This page lists all of the symbols used in phonetic SPR transcription for IBMTTS. It doesn't document their usage.
 
-## Vowels and Diphthongs
+### Vowels and Diphthongs
 
 | Symbol (SPR) | Symbol (IPA) | Example Words |
 | --- | --- | --- |
@@ -24,7 +24,7 @@ u | u uː | sOOn, flUte |
 | W | aʊ | mOUth, nOW |
 | Y | aɪ | bIte, fIre |
 
-## Consonants and Digraphs
+### Consonants and Digraphs
 
 | Symbol (SPR) | Symbol (IPA) | Example Words |
 | --- | --- | --- |
@@ -55,10 +55,10 @@ u | u uː | sOOn, flUte |
 | T | θ | THink, baTH |
 | Z | ʒ | beiGe, aSia |
 
-## Other Symbols
+### Other Symbols
 | Symbol (SPR) | Symbol (IPA) | Example Words | Notes |
 | --- | --- | --- | --- |
-| ? | ʔ | uh - oh | |
+| ? | ʔ | uh - oh | glottal stop |
 | 0 | | | zero stress marker |
 | 1 | ˈ | intoNation | |
 | 2 | ˌ | INTOnation | |

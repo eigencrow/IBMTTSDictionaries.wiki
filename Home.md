@@ -1,3 +1,5 @@
-Welcome to the IBMTTSDictionaries wiki!
+Welcome!
 
-Will provide information on pronunciation transcription for ETI Eloquence, as well as sources for correct pronunciations.
+Here is some organised information to help you, should you need it. At the moment you can:
+
+[Read the syntax cheat sheet](https://github.com/thunderdrop/IBMTTSDictionaries/wiki/Syntax-Cheat-Sheet)

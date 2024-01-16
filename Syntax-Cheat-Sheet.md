@@ -10,7 +10,7 @@ This page lists all of the symbols used in phonetic SPR transcription for IBMTTS
 | A | æ | strAnd, amAnda, finAnce |
 | c | ɔː | dAwn, wrOng, chOcolate |
 | E | ɛ | lEt, AIr, remEmber |
-| H | ʌ | strUt, reDuction |
+| H | ʌ | strUt, redUction |
 | i | i iː | tEEth, idEa, extrEme, sandY |
 | I | ɪ | Inside, kIt, commIt |
 | o | o oʊ | Home, contrOl, agO |
@@ -31,7 +31,7 @@ u | u uː | sOOn, flUte |
 | b | b | Boom, laB, aBle |
 | d | d | Data, olDer, reaD |
 | f | f | Friend, oFF |
-| F | ɽ | wriTer, miDDle, waiTing |
+| F | ɾ | wriTer, miDDle, waiTing |
 | g | g | Globe, baG |
 | h | h | Here, aHead |
 | J | dʒ | Jazz, Giant, raGe, briDGE |

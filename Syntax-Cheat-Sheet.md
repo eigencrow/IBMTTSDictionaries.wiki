@@ -59,7 +59,7 @@ u | u uː | sOOn, flUte |
 | Symbol (SPR) | Symbol (IPA) | Example Words | Notes |
 | --- | --- | --- | --- |
 | ? | ʔ | uh - oh | glottal stop |
-| 0 | | | zero stress marker |
+| 0 | | intonaTion| zero stress marker |
 | 1 | ˈ | intoNation | |
 | 2 | ˌ | INTOnation | |
 | . | | | syllable boundary marker, no effect on output |

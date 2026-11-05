@@ -1,6 +1,6 @@
 ## Overview
 
-This page lists all of the symbols used in phonetic SPR transcription for IBMTTS. It doesn't document their usage.
+This page lists all of the symbols used in phonetic SPR transcription of American English for ECI/IBMTTS. It doesn't document their usage.
 
 ### Vowels and Diphthongs
 

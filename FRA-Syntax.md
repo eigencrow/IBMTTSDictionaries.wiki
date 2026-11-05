@@ -21,7 +21,7 @@ Adapted from the IBM ViaVoice Outloud API Reference)
 | `c` | [ɔ] | pAUl, nOte, échalOtte |
 | `e` | [e] | cafÉ, dÉformER, ÉtÉ |
 | `E` | [ɛ] | pÈre, annuAIre, mEr
-| `'E~' | [ɛ̃] | fIn, plEIn, fAIm |
+| `'E~'` | [ɛ̃] | fIn, plEIn, fAIm |
 | `'eu'` | [y] | pEU, jEÛner, émEUte |
 | `i` | [i] | fIlm, rythmIQUE |
 | `o` | [o] | paule, tÔt, EAUX |
